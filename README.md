@@ -1,6 +1,6 @@
 # ReelText
 
-Editable titles for Adobe Premiere Pro 2027 on Windows. Version 1.1.0 includes 12 patterns, 12 looks and 12 animations. Each line has its own text layer.
+Editable titles for Adobe Premiere Pro 2027 on Windows. Version 1.1.1 includes 12 patterns, 12 looks and 12 animations, an adjustable line delay, and safety fixes that never overwrite your clips or keyframes. Each line has its own text layer.
 
 ## Install
 
