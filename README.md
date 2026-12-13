@@ -1,6 +1,6 @@
 # ReelText
 
-Editable titles for Adobe Premiere Pro 2027 on Windows. Version 1.0.0 includes 12 patterns, three looks (Text clean, Bold yellow and Gold) and 12 animations. Each line has its own text layer.
+Editable titles for Adobe Premiere Pro 2027 on Windows. Version 1.1.0 includes 12 patterns, 12 looks and 12 animations. Each line has its own text layer.
 
 ## Install
 
@@ -8,7 +8,7 @@ Editable titles for Adobe Premiere Pro 2027 on Windows. Version 1.0.0 includes 1
 2. Close Premiere Pro and download Setup from [Releases](https://github.com/sakthiieditor-netizen/reeltext/releases).
 3. Run Setup and reopen Premiere Pro. Choose **Window → Extensions → ReelText**.
 
-Setup is unsigned and Windows may block it. It replaces the installed ReelText folder and enables unsigned CEP extensions for the current user (PlayerDebugMode for CSXS 9–12). Avoid installing over a linked development copy.
+Setup is unsigned and Windows may block it. It preserves linked installations, replaces regular ReelText installations and enables unsigned CEP extensions for the current user (PlayerDebugMode for CSXS 9–12). Setup stops if it detects a linked development copy.
 
 ## Edit
 
@@ -17,4 +17,5 @@ Pick a pattern, look and animation, then click **Add at playhead**. Use the Type
 ## Updates
 
 On open, the panel checks version.json on GitHub. Choose **Update available → Download** to open a newer installer in your browser. Installation is manual. Editing works offline.
+
 
