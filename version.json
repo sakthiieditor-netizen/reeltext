@@ -1,5 +1,5 @@
 {
-  "notes": "144 editable templates, 12 animation presets and an in-panel update check.",
-  "version": "1.1.0",
-  "url": "https://github.com/sakthiieditor-netizen/reeltext/releases/download/v1.1.0/ReelText_Setup_1.1.0.exe"
+    "notes":  "Safety update: never overwrites timeline clips, respects locked tracks and your own keyframes, keeps original opacity/scale/rotation, plus adjustable 0-300 ms line delay.",
+    "version":  "1.1.1",
+    "url":  "https://github.com/sakthiieditor-netizen/reeltext/releases/download/v1.1.1/ReelText_Setup_1.1.1.exe"
 }
