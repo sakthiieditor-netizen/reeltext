@@ -1,5 +1,6 @@
 {
-    "notes":  "Safety update: never overwrites timeline clips, respects locked tracks and your own keyframes, keeps original opacity/scale/rotation, plus adjustable 0-300 ms line delay.",
-    "version":  "1.1.1",
-    "url":  "https://github.com/sakthiieditor-netizen/reeltext/releases/download/v1.1.1/ReelText_Setup_1.1.1.exe"
+    "notes":  "ReelText 2.0: Custom titles (type your own words, live preview, word/letter reveals, re-edit placed titles, backgrounds: darken, blur, clean white, behind subject) plus the 144 templates. Windows and Mac.",
+    "version":  "2.0.0",
+    "url":  "https://github.com/sakthiieditor-netizen/reeltext/releases/download/v2.0.0/ReelText_Setup_2.0.0.exe",
+    "mac":  "https://github.com/sakthiieditor-netizen/reeltext/releases/download/v2.0.0/ReelText_Mac_2.0.0.zip"
 }
